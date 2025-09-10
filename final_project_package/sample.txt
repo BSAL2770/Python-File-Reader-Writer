@@ -1,0 +1,5 @@
+Hello world
+This is a sample file.
+It contains multiple lines.
+Python is fun!
+Let's search for words here.
